@@ -2,7 +2,7 @@
 
 <img width="571" alt="Screenshot 2024-10-29 at 1 29 46 PM" src="https://github.com/user-attachments/assets/cc814c61-fe81-480c-9b0d-04d33f72a860">
 
-This project has been set up to support research conducted for the paper hosted [here](https://github.com/sheepskins/spottyai/blob/main/paper/ACRA24_Collaborative_LLM_Embodied_Agents_for_Human_Robot_Interaction.pdf). 
+This project has been set up to support research conducted for the paper hosted on [Arxiv](https://url.au.m.mimecastprotect.com/s/T_86C5QPr6sZ2nRqPIyixHkJdCK?domain=arxiv.org). 
 
 This research is focused on evaluating the performance of collaborative AI systems in the context of human-robot interaction. A demo video can be found [here](https://www.youtube.com/watch?v=OxwSWkKiHaA). 
 
